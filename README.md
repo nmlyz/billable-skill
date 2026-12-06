@@ -6,6 +6,10 @@
 
 Writes one line about a junior lawyer's work in 2027 to a text file: the billable skill of checking whether the cases an AI cited were invented. The program validates the line against its length and single-line limits before writing it, and writes the same bytes on every run.
 
+## What it writes
+
+A single sentence, kept under a strict character limit, about citation checking becoming the core chargeable task for junior lawyers. Nothing else is generated: no arguments, no network calls, no timestamps.
+
 ## Run it
 
 ```sh

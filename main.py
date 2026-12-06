@@ -1,3 +1,8 @@
+"""One forecast about junior legal work, written to a plain text file.
+
+The sentence is fixed, so every run produces identical bytes.
+"""
+
 import os
 
 ENTRY = "By 2027, a junior lawyer's main billable skill will be checking whether AI invented the cases it cited."
